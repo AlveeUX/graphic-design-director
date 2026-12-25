@@ -1,0 +1,38 @@
+name: Request contributor access
+description: Ask to join the people who can add lessons to this skill
+title: "Contributor request: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This request is public. Don't include phone numbers, private emails, client names or unreleased work.
+  - type: input
+    id: work
+    attributes:
+      label: Link to your design work
+      description: Portfolio, Behance, Dribbble or similar
+    validations:
+      required: true
+  - type: input
+    id: focus
+    attributes:
+      label: What do you mostly design?
+      placeholder: Packaging, social posts, brand identity
+    validations:
+      required: true
+  - type: textarea
+    id: experience
+    attributes:
+      label: How have you used this skill?
+      description: What you made with it, what worked and what it missed
+    validations:
+      required: true
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Agreement
+      options:
+        - label: I will remove client names, prices and confidential details from every run log
+          required: true
+        - label: I agree that my contributions are shared under the MIT licence
+          required: true
