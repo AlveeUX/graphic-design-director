@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 (2026-12-29)
+
+- New technique in `SKILL.md` (section 6a): depth-of-field blur for floating objects,
+  with values for the three depth layers.
+
 ## 0.2.0 (2026-12-25)
 
 - Only approved contributors record lessons; everyone else uses the skill and its updates.

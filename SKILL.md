@@ -132,6 +132,31 @@ Example: "Headline only: tracking -2% so it feels tighter and premium. Change no
 else." Change exactly that. If the request is vague ("make it pop"), translate it with
 `references/client-communication.md`, propose 2 concrete readings, and ask which one.
 
+## 6a. Technique: depth-of-field blur on floating objects
+
+Use it when floating objects (tiles, cards, stickers, devices, swatches) surround one main
+subject and the design needs real depth. It fakes a camera lens: one focus plane is sharp,
+and blur grows with distance from it.
+
+- **Pick the focus plane first:** the face, headline or main card. Everything on it stays
+  at 0 blur.
+- **Three depth layers:**
+  - In focus: scale 100%, blur 0, full opacity. Place these closest to the subject.
+  - In front: scale 130-160%, layer blur about 6-12px at full size (5-7px on a 1200px
+    canvas), full opacity. Put them at the frame edges, often half off the canvas.
+  - Behind: scale 60-80%, blur 2-4px (about 2.5px on 1200px), opacity 70-88%, tinted
+    slightly towards the background colour.
+- **Blur grows towards the edges and corners;** the centre stays crisp, so the eye lands
+  on the subject.
+- **Give each object its own tilt (about 7-15 degrees) and size.** No two share size, tilt
+  and blur, so the scatter feels natural.
+- **One light for all:** a lighter top edge and a soft tinted drop shadow falling the same
+  way on every object (follow `L-one-light-direction`).
+- **Use only the client's own or invented objects.** Never put third-party brand logos on
+  the tiles; label an invented sample brand as a sample on the design.
+- **In Figma:** Layer blur on each object, never on the subject. In HTML/CSS:
+  `filter: blur(Npx)` per object.
+
 ## 7. After a contributor's run: record what was learned
 
 Only approved contributors add to the shared lessons. Everyone else uses the skill with
